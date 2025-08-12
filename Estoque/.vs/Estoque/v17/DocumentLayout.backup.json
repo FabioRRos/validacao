@@ -1,0 +1,128 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Forms\\SistemaVendas\\Estoque\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD935767-ABD3-48DA-8677-F5447DA6236A}|Estoque.csproj|c:\\forms\\sistemavendas\\estoque\\formularios\\frmfechamentovenda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD935767-ABD3-48DA-8677-F5447DA6236A}|Estoque.csproj|solutionrelative:formularios\\frmfechamentovenda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD935767-ABD3-48DA-8677-F5447DA6236A}|Estoque.csproj|c:\\forms\\sistemavendas\\estoque\\formularios\\frmfechamentovenda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FD935767-ABD3-48DA-8677-F5447DA6236A}|Estoque.csproj|solutionrelative:formularios\\frmfechamentovenda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD935767-ABD3-48DA-8677-F5447DA6236A}|Estoque.csproj|c:\\forms\\sistemavendas\\estoque\\formularios\\frmvenda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD935767-ABD3-48DA-8677-F5447DA6236A}|Estoque.csproj|solutionrelative:formularios\\frmvenda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD935767-ABD3-48DA-8677-F5447DA6236A}|Estoque.csproj|C:\\Forms\\SistemaVendas\\Estoque\\formularios\\frmvenda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FD935767-ABD3-48DA-8677-F5447DA6236A}|Estoque.csproj|solutionrelative:formularios\\frmvenda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD935767-ABD3-48DA-8677-F5447DA6236A}|Estoque.csproj|C:\\Forms\\SistemaVendas\\Estoque\\services\\acaofrmvendas\\acaoformvenda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD935767-ABD3-48DA-8677-F5447DA6236A}|Estoque.csproj|solutionrelative:services\\acaofrmvendas\\acaoformvenda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD935767-ABD3-48DA-8677-F5447DA6236A}|Estoque.csproj|c:\\forms\\sistemavendas\\estoque\\data\\venda\\formalizavenda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD935767-ABD3-48DA-8677-F5447DA6236A}|Estoque.csproj|solutionrelative:data\\venda\\formalizavenda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmFechamentoVenda.cs",
+              "DocumentMoniker": "C:\\Forms\\SistemaVendas\\Estoque\\Formularios\\frmFechamentoVenda.cs",
+              "RelativeDocumentMoniker": "Formularios\\frmFechamentoVenda.cs",
+              "ToolTip": "C:\\Forms\\SistemaVendas\\Estoque\\Formularios\\frmFechamentoVenda.cs",
+              "RelativeToolTip": "Formularios\\frmFechamentoVenda.cs",
+              "ViewState": "AgIAAOMAAAAAAAAAAAAAAPIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T19:08:28.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmVenda.cs",
+              "DocumentMoniker": "C:\\Forms\\SistemaVendas\\Estoque\\Formularios\\frmVenda.cs",
+              "RelativeDocumentMoniker": "Formularios\\frmVenda.cs",
+              "ToolTip": "C:\\Forms\\SistemaVendas\\Estoque\\Formularios\\frmVenda.cs",
+              "RelativeToolTip": "Formularios\\frmVenda.cs",
+              "ViewState": "AgIAADkBAAAAAAAAAADwv7kBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T19:15:06.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmFechamentoVenda.cs [Design]",
+              "DocumentMoniker": "C:\\Forms\\SistemaVendas\\Estoque\\Formularios\\frmFechamentoVenda.cs",
+              "RelativeDocumentMoniker": "Formularios\\frmFechamentoVenda.cs",
+              "ToolTip": "C:\\Forms\\SistemaVendas\\Estoque\\Formularios\\frmFechamentoVenda.cs [Design]",
+              "RelativeToolTip": "Formularios\\frmFechamentoVenda.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T18:55:50.896Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmVenda.cs [Design]",
+              "DocumentMoniker": "C:\\Forms\\SistemaVendas\\Estoque\\Formularios\\frmVenda.cs",
+              "RelativeDocumentMoniker": "Formularios\\frmVenda.cs",
+              "ToolTip": "C:\\Forms\\SistemaVendas\\Estoque\\Formularios\\frmVenda.cs [Design]",
+              "RelativeToolTip": "Formularios\\frmVenda.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:39:10.105Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AcaoFormVenda.cs",
+              "DocumentMoniker": "C:\\Forms\\SistemaVendas\\Estoque\\Services\\AcaoFrmVendas\\AcaoFormVenda.cs",
+              "RelativeDocumentMoniker": "Services\\AcaoFrmVendas\\AcaoFormVenda.cs",
+              "ToolTip": "C:\\Forms\\SistemaVendas\\Estoque\\Services\\AcaoFrmVendas\\AcaoFormVenda.cs",
+              "RelativeToolTip": "Services\\AcaoFrmVendas\\AcaoFormVenda.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAwwBkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T21:14:48.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormalizaVenda.cs",
+              "DocumentMoniker": "C:\\Forms\\SistemaVendas\\Estoque\\DATA\\Venda\\FormalizaVenda.cs",
+              "RelativeDocumentMoniker": "DATA\\Venda\\FormalizaVenda.cs",
+              "ToolTip": "C:\\Forms\\SistemaVendas\\Estoque\\DATA\\Venda\\FormalizaVenda.cs",
+              "RelativeToolTip": "DATA\\Venda\\FormalizaVenda.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T18:48:06.967Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
